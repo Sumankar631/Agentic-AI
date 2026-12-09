@@ -1,0 +1,34 @@
+# Core LangGraph
+langgraph
+
+# LangChain
+langchain
+langchain-core
+langchain-text-splitters
+langchain-community
+langchain_groq
+pypdf
+
+# Environment variables
+python-dotenv
+
+# Jupyter
+jupyter
+notebook
+ipykernel
+ipywidgets
+beautifulsoup4
+
+# Graph visualization
+grandalf
+graphviz
+
+# Common AI/LLM utilities
+tiktoken
+pydantic
+
+
+# LangGraph Studio / CLI
+langgraph-cli
+
+dotenv
